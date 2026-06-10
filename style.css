@@ -1,0 +1,122 @@
+/* Style général */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #fcfcfc;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Conteneur principal */
+.container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Section formulaire */
+.form-section,
+.image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.form-wrapper {
+    width: 100%;
+    max-width: 450px;
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+/* Champs formulaire */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    color: #4a90e2;
+    margin-bottom: 5px;
+}
+
+.input-group input,
+.input-group select {
+    width: 100%;
+    border: none;
+    border-bottom: 2px solid #ddd;
+    padding: 8px 0;
+    outline: none;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+    border-bottom-color: #4a90e2;
+}
+
+/* Checkbox */
+.checkbox-group {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Liens */
+.accent-link {
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+/* Bouton */
+.btn-signup {
+    background: #4a90e2;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.btn-signup:hover {
+    background: #357abd;
+}
+
+/* Image */
+.image-section {
+    background: #f4f7f6;
+}
+
+.image-section img {
+    width: 90%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+}
